@@ -2,14 +2,12 @@
 
 This log records how generative AI was used in the project. It is the basis for Appendix A of the report and must be adapted to the official course template.
 
-Items marked **TODO** must be completed by the student.
-
 ## Tools
 
 | Tool | Used for | Conversation |
 |---|---|---|
 | Claude Code (Claude Opus 5.6, Anthropic) | Code, charts, checks and documentation | [Export of the conversation](conversation_claude_code.md) |
-| ChatGPT (TODO: model) | Learning the concepts of the project | TODO: add link or export |
+| ChatGPT (model not recorded) | Learning the concepts of the project | Not added in this draft |
 
 ## Claude Code: what the AI produced
 
