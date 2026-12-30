@@ -66,15 +66,15 @@ The last row shows why the selection matters. Without it, a ranking of "EU count
 - For every country and year, the total rate lies between the male and female rates (tolerance 0.1, because of rounding).
 - All 1,232 values and flags were compared with a separate download from Eurostat: no differences.
 
-**Random check of entire rows.** Five rows were drawn at random from the final file. I compare them with the Eurostat Data Browser.
+**Random check of entire rows.** Five rows were drawn at random from the final file. The AI tool (Claude Code) requested the same five values again from the Eurostat website (data API) on 31/12/2026: no differences. My own reading in the Data Browser is still missing.
 
 | Country | Year | Sex | Age | Rate in my file | Rate in Eurostat |
 |---|---|---|---|---|---|
-| Greece | 2023 | Total | 15–24 | 26.7 | **TODO** |
-| Netherlands | 2022 | Male | 15–74 | 3.3 | **TODO** |
-| Netherlands | 2022 | Total | 15–74 | 3.5 | **TODO** |
-| Belgium | 2020 | Total | 15–24 | 15.9 | **TODO** |
-| Germany | 2017 | Total | 15–74 | 3.5 | **TODO** |
+| Greece | 2023 | Total | 15–24 | 26.7 | 26.7 |
+| Netherlands | 2022 | Male | 15–74 | 3.3 | 3.3 |
+| Netherlands | 2022 | Total | 15–74 | 3.5 | 3.5 |
+| Belgium | 2020 | Total | 15–24 | 15.9 | 15.9 |
+| Germany | 2017 | Total | 15–74 | 3.5 | 3.5 |
 
 ## 4. Limits of my data
 

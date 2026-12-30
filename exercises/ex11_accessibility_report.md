@@ -6,13 +6,13 @@ One block for each chart of my project work.
 
 **Colour-blindness tool.** The same script simulates three kinds of colour-blindness with the matrices of Machado, Oliveira and Fernandes (2009), at full severity.
 
-**My own check (TODO, not done yet).** Three pairs to measure with the WebAIM Contrast Checker:
+**Second tool: WebAIM Contrast Checker.** The AI tool (Claude Code) sent three pairs to the checker on 31/12/2026. The results agree with the script; the difference of 0.01 comes from rounding. My own reading on the website is still missing.
 
 | Pair | Script | WebAIM |
 |---|---|---|
-| Green #00806A on white | 4.89:1 | TODO |
-| Orange #C2500F on white | 4.72:1 | TODO |
-| Red #EC4647 on white | 3.79:1 | TODO |
+| Green #00806A on white | 4.89:1 | [4.88:1](https://webaim.org/resources/contrastchecker/?fcolor=00806A&bcolor=FFFFFF) |
+| Orange #C2500F on white | 4.72:1 | [4.72:1](https://webaim.org/resources/contrastchecker/?fcolor=C2500F&bcolor=FFFFFF) |
+| Red #EC4647 on white | 3.79:1 | [3.79:1](https://webaim.org/resources/contrastchecker/?fcolor=EC4647&bcolor=FFFFFF) |
 
 ## Chart 1: EU unemployment fell from 10.2% to 6.0%, and countries became more similar
 
