@@ -9,7 +9,7 @@ Items marked **TODO** must be completed by the student.
 | Tool | Used for | Conversation |
 |---|---|---|
 | Claude Code (Claude Opus 5.6, Anthropic) | Code, charts, checks and documentation | [Export of the conversation](conversation_claude_code.md) |
-| ChatGPT (TODO: model) | TODO: confirm. Planned use: learning concepts | TODO: add link or export |
+| ChatGPT (TODO: model) | Learning the concepts of the project | TODO: add link or export |
 
 ## Claude Code: what the AI produced
 
@@ -46,5 +46,5 @@ Dates of use: 30/12/2026 and 31/12/2026
 - Chose the topic, dataset, period and initial research questions, and downloaded the original workbook.
 - Set up the repository and environment, and wrote the first cells of notebook 01.
 - Made and published Chart 5 in Datawrapper.
-- TODO: describe which results you checked yourself and how.
-- TODO: describe what you changed or decided after reviewing the AI output.
+- Ran the notebooks and looked at the output, read the numbers in the charts and read the slides of the report.
+- Changed the colours and the note of Chart 5, chose Datawrapper and not Power BI as the second tool, and chose the licence CC BY 4.0.
