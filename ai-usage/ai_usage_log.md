@@ -6,7 +6,7 @@ This log records how generative AI was used in the project. It is the basis for 
 
 | Tool | Used for | Conversation |
 |---|---|---|
-| Claude Code (Claude Opus 5.6, Anthropic) | Code, charts, checks and documentation | [Export of the conversation](conversation_claude_code.md) |
+| Claude Code (Claude Opus 5.6, Anthropic) | Code, charts, checks and documentation | [Summary](conversation_summary.md), [export of messages 1–35](conversation_claude_code.md) |
 | ChatGPT (model not recorded) | Learning the concepts of the project | Not added in this draft |
 
 ## Claude Code: what the AI produced
