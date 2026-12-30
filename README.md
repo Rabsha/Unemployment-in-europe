@@ -106,5 +106,5 @@ If `import pandas` fails, select the `.venv` environment as the notebook kernel.
 - [x] Data collection and cleaning
 - [x] Analysis and Python charts
 - [x] Chart 5 with a second tool: [Datawrapper](https://datawrapper.dwcdn.net/KTYAe/3/) ([image](outputs/charts/05_datawrapper_country_ranking_2025.png), [data](outputs/charts/05_country_ranking_2025_data.csv))
-- [ ] Course exercises (drafts): [1 AI statement](exercises/ex01_personal_statement.md), [4 cleaning report](exercises/ex04_cleaning_report.md), [7 tools log](exercises/ex07_tools_log.md), [11 accessibility report](exercises/ex11_accessibility_report.md)
+- [x] Course exercises: [1 AI statement](exercises/ex01_personal_statement.md), [4 cleaning report](exercises/ex04_cleaning_report.md), [7 tools log](exercises/ex07_tools_log.md), [11 accessibility report](exercises/ex11_accessibility_report.md)
 - [ ] Project report ([draft PDF](report/unemployment_europe_draft.pdf))
