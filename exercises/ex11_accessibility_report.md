@@ -6,7 +6,7 @@ One block for each chart of my project work.
 
 **Colour-blindness tool.** The same script simulates three kinds of colour-blindness with the matrices of Machado, Oliveira and Fernandes (2009), at full severity.
 
-**Second tool: WebAIM Contrast Checker.** The AI tool (Claude Code) sent three pairs to the checker on 31/12/2026. The results agree with the script; the difference of 0.01 comes from rounding. My own reading on the website is still missing.
+**Second tool: WebAIM Contrast Checker.** The AI tool (Claude Code) sent three pairs to the checker on 31/12/2026. The results agree with the script; the difference of 0.01 comes from rounding. I then opened the three links and read the ratios on the website myself.
 
 | Pair | Script | WebAIM |
 |---|---|---|
