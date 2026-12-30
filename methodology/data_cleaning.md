@@ -27,7 +27,7 @@ The code is in `notebooks/02_data_cleaning.ipynb`.
 | Use the workbook sheet with unit "Percentage of population in the labour force" (`Sheet 3`) | This is the unemployment rate. `Sheet 2` divides by the total population instead. |
 | Keep the 27 EU countries and the EU-27 aggregate; remove other areas | The project covers the EU-27. |
 | Label the aggregate as `EU aggregate` in `geo_type` | It must not be counted or ranked as a country. |
-| Reshape the workbook from one column per year to one row per country and year | All groups then share one structure for analysis, Matplotlib and Power BI. |
+| Reshape the workbook from one column per year to one row per country and year | All groups then share one structure for analysis, Matplotlib and Datawrapper. |
 | Keep Eurostat flags in their own column | Flagged values need care when compared over time. |
 | No values estimated, filled or changed | There are no missing values for the EU-27. |
 

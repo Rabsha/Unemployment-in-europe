@@ -1,5 +1,7 @@
 # Power BI chart: unemployment rate by country, 2025
 
+> **Not used.** The second visualization tool of the project is Datawrapper (Chart 5). These instructions are optional.
+
 This chart ranks the 27 EU countries by unemployment rate in 2025. It complements the Python charts, which show changes over time and differences between groups.
 
 **Data:** `data/processed/unemployment_clean.csv` (created by `notebooks/02_data_cleaning.ipynb`)
