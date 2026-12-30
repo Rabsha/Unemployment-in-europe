@@ -1,10 +1,10 @@
 # Exercise 7: Log of my tests with tools
 
-> **DRAFT.** Not finished: the paper sketch is missing.
-
 ## Paper sketch
 
-TODO: add a photo of the sketch, for example `exercises/ex07_sketch.jpg`.
+![Hand-drawn bar chart of the unemployment rate in Spain, Greece, the EU-27, Germany and Czechia, 2025](ex07_sketch.jpg)
+
+I drew this sketch by hand on 31/12/2026, **after** Chart 5 and not before it, following a simple layout suggested by the AI tool. It shows the idea of Chart 5 with four countries and the EU-27, from the highest to the lowest rate. The heights show the order, not the exact scale; the values are written below the names.
 
 ## Tests
 
